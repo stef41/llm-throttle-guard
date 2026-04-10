@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-throttle-guard"
+version = "0.1.0"
+description = "Token-bucket rate limiter for LLM API calls with per-model limits"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "Zach", email = "zacharie@astera.org"}]
+keywords = ["llm", "rate-limit", "api", "throttle", "token-bucket"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
